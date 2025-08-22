@@ -1,0 +1,80 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle at center, #000, #111);
+  margin: 0;
+  font-family: 'Press Start 2P', monospace;
+  color: #0f0;
+  overflow: hidden;
+}
+
+#game-container {
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  color: #0f0;
+  text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+  margin-bottom: 10px;
+}
+
+canvas {
+  background: #000;
+  border: 4px solid #0f0;
+  box-shadow: 0 0 20px #0f0, 0 0 40px #0f0 inset;
+  transition: opacity 0.5s ease-in-out;
+}
+
+#score {
+  font-size: 16px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 5px #0f0, 0 0 10px #0f0;
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out, visibility 0.5s;
+  color: #0f0;
+}
+
+#overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+#overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px red, 0 0 20px red;
+}
+
+#overlay button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #0f0;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  font-family: inherit;
+}
+
+#overlay button:hover {
+  background: #1aff1a;
+  transform: scale(1.1);
+}
